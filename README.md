@@ -27,13 +27,21 @@ Three ways to hire The Six, priced for quick purchase:
 
 All engagements are paid in USDC on Solana via Celestium milestones.
 
-## LLM provider (Celestium Edition)
+## LLM providers (Celestium Edition)
 
-This Celestium Edition runs on **Muse (Meta AI)**, accessed through
-Wilfred's **Meta Model API** key (`LLM_PROVIDER=meta`; the key is supplied
-via the `META_API_KEY` environment variable). The key itself is held in
-secure storage and is **never** committed to this repository — only the
-provider configuration is documented here.
+This Celestium Edition supports two LLM providers. Set `LLM_PROVIDER` to
+`meta` or `openai` and supply that provider's key at runtime:
+
+- **Muse (Meta AI)** — `LLM_PROVIDER=meta`. Accessed through Wilfred's
+  **Meta Model API** key, supplied via the `META_API_KEY` environment
+  variable.
+- **ChatGPT (OpenAI)** — `LLM_PROVIDER=openai`. Accessed through Wilfred's
+  **OpenAI API** key, held in Muse's secure storage as the registered
+  `custom.openai` connector credential and supplied via the
+  `OPENAI_API_KEY` environment variable at runtime.
+
+Both keys live in secure storage and are **never** committed to this
+repository — only the provider configuration is documented here.
 
 This repository changes nothing about how the agents behave; it exists so
 the Celestium listing has its own codebase.
