@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "engineering_sprint_plan",
+  "type": "object",
+  "required": [
+    "title",
+    "summary",
+    "sprint_goal",
+    "duration_weeks",
+    "committed_work",
+    "capacity_notes",
+    "risks"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sprint_goal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "duration_weeks": {
+      "type": "number"
+    },
+    "committed_work": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "capacity_notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": true
+}

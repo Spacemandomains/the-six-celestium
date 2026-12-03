@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "brand_messaging",
+  "type": "object",
+  "required": [
+    "title",
+    "summary",
+    "brand_promise",
+    "value_propositions",
+    "voice_and_tone",
+    "key_phrases",
+    "proof_points",
+    "avoid"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "brand_promise": {
+      "type": "string",
+      "minLength": 1
+    },
+    "value_propositions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "voice_and_tone": {
+      "type": "string",
+      "minLength": 1
+    },
+    "key_phrases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "proof_points": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "avoid": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": true
+}

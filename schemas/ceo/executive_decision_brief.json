@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "executive_decision_brief",
+  "type": "object",
+  "required": [
+    "title",
+    "summary",
+    "decision",
+    "options",
+    "pros_and_cons",
+    "recommendation",
+    "impact_if_delayed",
+    "reversibility"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "pros_and_cons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "recommendation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "impact_if_delayed": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reversibility": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": true
+}

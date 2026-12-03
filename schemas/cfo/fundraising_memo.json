@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "fundraising_memo",
+  "type": "object",
+  "required": [
+    "title",
+    "summary",
+    "raise_target",
+    "use_of_funds",
+    "traction_highlights",
+    "investor_profile",
+    "timeline",
+    "risks"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "raise_target": {
+      "type": "number"
+    },
+    "use_of_funds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "traction_highlights": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "investor_profile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": true
+}

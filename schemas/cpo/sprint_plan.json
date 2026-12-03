@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "sprint_plan",
+  "type": "object",
+  "required": [
+    "title",
+    "summary",
+    "sprint_goal",
+    "duration_weeks",
+    "committed_items",
+    "stretch_items",
+    "risks"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sprint_goal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "duration_weeks": {
+      "type": "number"
+    },
+    "committed_items": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "stretch_items": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": true
+}

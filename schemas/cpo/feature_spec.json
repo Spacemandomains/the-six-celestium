@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "feature_spec",
+  "type": "object",
+  "required": [
+    "title",
+    "summary",
+    "feature_name",
+    "user_problem",
+    "behaviour",
+    "acceptance_criteria",
+    "edge_cases"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "feature_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "user_problem": {
+      "type": "string",
+      "minLength": 1
+    },
+    "behaviour": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "acceptance_criteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "edge_cases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": true
+}
