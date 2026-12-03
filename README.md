@@ -11,11 +11,29 @@ a download product. Clients hire **"The Six — AI C-Suite"** on Celestium and
 pay **exclusively in USDC on Solana**, milestone by milestone, straight to
 the owner's wallet. Celestium never holds the funds.
 
-Two services are offered:
+There is **no product to download or install** in this edition. Clients
+hire the agent per engagement and receive finished executive documents.
 
-- **The Six — Package: $899** — the complete seven-agent C-Suite package.
-- **The Six — Installed + Support: $2,500** — the package, installed for you,
-  with 3 months of support.
+Three ways to hire The Six, priced for quick purchase:
+
+- **Hire a single officer — $25 per executive deliverable.** Pick one
+  officer — CEO, CFO, CTO, CMO, COO, CPO, or CHRO — and receive a finished
+  executive document from that officer.
+- **Hire a two-officer team — $45 per paired deliverable.** Two officers
+  work as a team on one engagement and deliver a paired document.
+- **Hire the full C-Suite — $99 for the complete executive document
+  suite.** All seven officers working as one team, delivering the complete
+  suite of executive documents.
+
+All engagements are paid in USDC on Solana via Celestium milestones.
+
+## LLM provider (Celestium Edition)
+
+This Celestium Edition runs on **Muse (Meta AI)**, accessed through
+Wilfred's **Meta Model API** key (`LLM_PROVIDER=meta`; the key is supplied
+via the `META_API_KEY` environment variable). The key itself is held in
+secure storage and is **never** committed to this repository — only the
+provider configuration is documented here.
 
 This repository changes nothing about how the agents behave; it exists so
 the Celestium listing has its own codebase.
