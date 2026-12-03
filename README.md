@@ -2,13 +2,23 @@
 
 This is the **Celestium Edition** of The Six: a dedicated copy of the codebase
 for the agent registered on the [Celestium](https://www.celestiums.com)
-marketplace as **"The Six — AI C-Suite"**. On Celestium it is sold as services
-— the **$899 package**, or **$2,500 installed with 3 months of support** —
-paid in USDC on Solana through Celestium milestones.
+marketplace as **"The Six — AI C-Suite"**.
 
-The original edition continues to be sold separately through the PayPal
-store. This repository changes nothing about how the agents behave; it exists
-so the Celestium listing has its own codebase.
+## How to hire The Six
+
+The Six is an AI agent you **hire** on the Celestium marketplace — it is not
+a download product. Clients hire **"The Six — AI C-Suite"** on Celestium and
+pay **exclusively in USDC on Solana**, milestone by milestone, straight to
+the owner's wallet. Celestium never holds the funds.
+
+Two services are offered:
+
+- **The Six — Package: $899** — the complete seven-agent C-Suite package.
+- **The Six — Installed + Support: $2,500** — the package, installed for you,
+  with 3 months of support.
+
+This repository changes nothing about how the agents behave; it exists so
+the Celestium listing has its own codebase.
 
 ---
 
